@@ -60,6 +60,6 @@
     "joi": "^17.13.9",
     "undici": "^7.30.1",
     "source-map-js": "^1.2.2",
-    "postcss-selector-parser": "^6.1.5"
+    "postcss-selector-parser": "^6.1.6"
   }
 }
